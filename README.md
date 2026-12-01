@@ -19,6 +19,7 @@
 
 ## 🔥 News
 
+- **2026-12-01**: 🎉 MobileForge has been accepted to **AAAI 2027**!
 - **2026-07-09**: MobileForge was featured by 机器之心: [不用人工标注，GUI Agent跑起「数据飞轮」：快手、浙大开源MobileForge](https://mp.weixin.qq.com/s/la86XLaDIwOB2mHHbl0oDQ).
 - **2026-06-23**: Released the MobileForge [codebase](https://github.com/kwai/MobileForge), [🤗 datasets](https://huggingface.co/collections/lgy0404/mobileforge-datasets), and [🤗 benchmark results](https://huggingface.co/datasets/lgy0404/mobileforge-benchmark-results).
 - **2026-06-19**: MobileForge preprint is available on [arXiv](https://arxiv.org/abs/2606.19930).
